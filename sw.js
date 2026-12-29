@@ -2,7 +2,7 @@
    Caches ONLY the app shell (HTML, manifest, icons) and fonts.
    User data lives in localStorage, which a service worker cannot read or overwrite,
    and no data is ever fetched from or sent to a server. Bump SHELL when you ship an update. */
-const SHELL = 'blushe-shell-v3', FONTS = 'blushe-fonts-v1';
+const SHELL = 'blushe-shell-v5', FONTS = 'blushe-fonts-v1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 
 self.addEventListener('install', e => e.waitUntil(
